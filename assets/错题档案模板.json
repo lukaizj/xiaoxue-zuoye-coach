@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "student": { "name": "待填", "grade": 4 },
+  "terms": [
+    {
+      "termId": "2026-2027_四年级上",
+      "academicYear": "2026-2027",
+      "grade": 4,
+      "term": "上",
+      "textbook": "待填（如：北师大版 四年级上册）",
+      "summary": {
+        "errorCount": 0,
+        "byStatus": { "open": 0, "reviewing": 0, "closed": 0 },
+        "byKnowledgePoint": {},
+        "byErrorType": {},
+        "bySource": {},
+        "aiMisjudgmentCount": 0
+      },
+      "errors": [],
+      "pendingVerify": [],
+      "verifiedCorrect": [],
+      "dailyStats": []
+    }
+  ]
+}
